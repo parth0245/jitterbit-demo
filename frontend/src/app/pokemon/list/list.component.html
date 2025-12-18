@@ -1,0 +1,23 @@
+<div class="pokemon-list-container">
+    <div class="search-container">
+        <input type="text" placeholder="Search Pokemon" class="search-box" [(ngModel)]="searchText" />
+        <span class="searchButton" (click)="search()">Search</span>
+    </div>
+    <div class="pokemon-list">
+        <div *ngFor="let pokemon of list" class="pokemon-item" (click)="viewDetails(pokemon)">
+            <div class="pokemon-image">
+                <img [src]="pokemon.sprites.front_default || pokemon.sprites.back_default" alt="{{ pokemon.name }}" />
+            </div>
+            <div class="pokemon-info">
+                <div class="pokemon-id" style="color: #919191;">{{ '#' + pokemon.id }}</div>
+                <div class="pokemon-name">{{ pokemon.name | titlecase }}</div>
+                <div class="pokemon-type" [ngStyle]="{'margin-left': i > 0 ? '4px' : '0'}" [ngClass]="type.type.name"
+                    *ngFor="let type of pokemon.types;let i = index">{{ type.type.name | titlecase }} </div>
+            </div>
+        </div>
+        <div *ngIf="list.length === 0"> No Data Found</div>
+    </div>
+    <div class="btn-container">
+        <div class="loadMoreButton" (click)="loadMore()">Load More</div>
+    </div>
+</div>

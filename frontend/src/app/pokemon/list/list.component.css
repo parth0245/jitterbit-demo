@@ -1,0 +1,94 @@
+.pokemon-list-container {
+  /* background: url(../../../assets/images/container_bg.png); */
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+}
+.search-box {
+  height: 34px;
+  width: 300px;
+  border-radius: 5px;
+  font-size: 16px;
+  padding: 5px;
+  font-family: "Flexo-Medium", arial, sans-serif;
+}
+.searchButton {
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  margin-left: 8px;
+  padding: 0px 16px;
+  color: white;
+  cursor: pointer;
+}
+.pokemon-list {
+  /* margin: 60px auto 24px auto; */
+  margin: 0 auto;
+  padding: 24px 0 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  width: 1150px;
+}
+
+.pokemon-item {
+  background-color: #eee;
+  border-radius: 5px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  height: 116px;
+  width: 248px;
+}
+.pokemon-item:hover {
+  box-shadow: 0px 0px 10px 0px #ccc;
+}
+
+.pokemon-image img {
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pokemon-info {
+  margin-left: 12px;
+  /* display: flex;
+  flex-direction: column; */
+}
+
+.pokemon-name {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 8px;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+
+.loadMoreButton {
+  font-weight: 500;
+  width: 120px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  display: block;
+  cursor: pointer;
+  padding: 7px;
+}
+.loadMoreButton:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}

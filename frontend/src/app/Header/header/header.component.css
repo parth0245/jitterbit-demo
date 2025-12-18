@@ -1,0 +1,10 @@
+header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  color: white;
+  font-size: 24px;
+  box-shadow: 0px 12px 18px #ccc;
+}

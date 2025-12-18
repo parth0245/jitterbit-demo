@@ -1,0 +1,85 @@
+/* You can add global styles to this file, and also import other style files */
+@font-face {
+  font-family: "Flexo-Medium";
+  src: url("assets/fonts/Flexo-Medium.woff2") format("woff2"),
+    url("assets/fonts/Flexo-Medium.woff") format("woff");
+  font-style: normal;
+}
+
+* {
+  user-select: none;
+}
+
+body {
+  font-family: "Flexo-Medium", arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url(./assets/images/container_bg.png);
+}
+
+.pokemon-type {
+  font-size: 13px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+
+  display: inline;
+  padding: 2px 5px;
+}
+
+.pokemon-type.fire {
+  background-color: #f08030;
+}
+.pokemon-type.water {
+  background-color: #4592c4;
+}
+.pokemon-type.grass {
+  background-color: #9bcc50;
+}
+
+.pokemon-type.poison {
+  background-color: #b97fc9;
+}
+.pokemon-type.flying {
+  background: linear-gradient(180deg, #3dc7ef 50%, #bdb9b8 50%) !important;
+  color: black;
+}
+.pokemon-type.normal {
+  background-color: #a4acaf;
+}
+.pokemon-type.bug {
+  background-color: #729f3f;
+}
+
+.pokemon-type.electric {
+  background-color: #eed535;
+}
+.pokemon-type.fairy {
+  background-color: #fdb9e9;
+}
+.pokemon-type.fighting {
+  background-color: #d56723;
+}
+.pokemon-type.psychic {
+  background-color: #f366b9;
+}
+.pokemon-type.rock {
+  background-color: #a38c21;
+}
+.pokemon-type.ghost {
+  background-color: #7b62a3;
+}
+.pokemon-type.ice {
+  background-color: #51c4e7;
+}
+.pokemon-type.steel {
+  background-color: #9eb7b8;
+}
+.pokemon-type.dragon {
+  background: linear-gradient(180deg, #53a4cf 50%, #f16e57 50%);
+}
+.pokemon-type.ground {
+  background: linear-gradient(180deg, #f7de3f 50%, #ab9842 50%) !important;
+  color: black;
+}

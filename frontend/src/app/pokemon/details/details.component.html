@@ -1,0 +1,50 @@
+<div class="pokemon-details-container" *ngIf="detail">
+    <div>
+        <h1>{{detail.name | titlecase}}
+            <span style="color:#919191"> {{'#'+detail.id}}</span>
+        </h1>
+    </div>
+
+    <div>
+        <select class="pokemon-varieties">
+            <option *ngFor="let variety of detail.varieties" [value]="variety.pokemon.name">
+                {{ variety.pokemon.name | titlecase }}
+            </option>
+        </select>
+    </div>
+
+    <div class="pokemon-detail">
+        <div class="pokemon-detail-image">
+            <img [src]="detail.sprites.front_default || detail.sprites.back_default" alt="{{ detail.name }}" />
+        </div>
+        <div class="pokemon-detail-info-container">
+            <div style="font-size: 24px;margin-bottom: 16px;">{{detail.description | titlecase}}</div>
+            <div class="pokemon-detail-version-info">
+                Versions:
+                <span *ngFor="let v of detail.versions" class="version-button"
+                    [ngClass]="v.version.name === detail.selectedVersions ? 'selected' : ''"
+                    (click)="changeVersion(v.version.name)">
+                    {{v.version.name | titlecase }}
+                </span>
+            </div>
+            <div class="pokemon-detail-box-info">
+                <div style="padding: 0px 0px 16px 0px;"><span style="color: white;">Height:</span> {{ detail.height }}
+                </div>
+                <div style="padding: 16px 0px 16px 0px;"><span style="color: white;">Weight:</span> {{ detail.weight }}
+                </div>
+                <div style="padding: 16px 0px 16px 0px;"><span style="color: white;">Base Experience:</span> {{
+                    detail.base_experience }}</div>
+                <div style="padding: 16px 0px 0px 0px;">
+                    <span style="color: white;">Abilities:</span>
+                    {{ detail.abilities}}
+                </div>
+            </div>
+            <div>
+                <div style="font-size: 24px;margin-bottom: 16px;">Type</div>
+                <div class="pokemon-type" style="font-size: 22px;" [ngStyle]="{'margin-left': i > 0 ? '8px' : '0'}"
+                    [ngClass]="type.type.name" *ngFor="let type of detail.types;let i = index">{{ type.type.name |
+                    titlecase }} </div>
+            </div>
+        </div>
+    </div>
+</div>
